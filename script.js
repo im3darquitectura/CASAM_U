@@ -45,7 +45,7 @@
   }
  ],
  "hfov": 360,
- "label": "14. 360 OFICINA    M+U",
+ "label": "14. 360 OFICINA    BALMORAL",
  "id": "panorama_679C34E6_6977_3D09_41C1_1891807DFB93",
  "thumbnailUrl": "media/panorama_679C34E6_6977_3D09_41C1_1891807DFB93_t.jpg",
  "cardboardMenu": "this.Menu_7B1A2C33_69BD_2D0F_41D4_D329BF96A750",
@@ -387,7 +387,7 @@
   }
  ],
  "hfov": 360,
- "label": "1 B. 360 PARQUEADERO - CASA    M+U",
+ "label": "1 B. 360 PARQUEADERO - CASA    BALMORAL",
  "id": "panorama_64815E60_696B_2D09_41A5_3B13B1B8899A",
  "class": "Panorama",
  "thumbnailUrl": "media/panorama_64815E60_696B_2D09_41A5_3B13B1B8899A_t.jpg",
@@ -2609,7 +2609,7 @@
   }
  ],
  "hfov": 360,
- "label": "13. 360 JUEGOS NI\u00d1OS    M+U",
+ "label": "13. 360 JUEGOS NI\u00d1OS    BALMORAL",
  "id": "panorama_679474EE_6975_3D19_41B3_3F63FD3C5FA7",
  "thumbnailUrl": "media/panorama_679474EE_6975_3D19_41B3_3F63FD3C5FA7_t.jpg",
  "cardboardMenu": "this.Menu_7B1A2C33_69BD_2D0F_41D4_D329BF96A750",
@@ -5009,7 +5009,7 @@
   }
  ],
  "hfov": 360,
- "label": "15. 360 BA\u00d1O PPAL - CASA    M+U",
+ "label": "15. 360 BA\u00d1O PPAL - CASA    BALMORAL",
  "id": "panorama_66510F7A_696B_2BF9_41D0_A25D955135FD",
  "thumbnailUrl": "media/panorama_66510F7A_696B_2BF9_41D0_A25D955135FD_t.jpg",
  "cardboardMenu": "this.Menu_7B1A2C33_69BD_2D0F_41D4_D329BF96A750",
@@ -5362,7 +5362,7 @@
   }
  ],
  "hfov": 360,
- "label": "16. 360 BA\u00d1O AUX - CASA    M+U",
+ "label": "16. 360 BA\u00d1O AUX - CASA    BALMORAL",
  "id": "panorama_6605BA5C_6977_7539_41D9_E0F5618E176A",
  "thumbnailUrl": "media/panorama_6605BA5C_6977_7539_41D9_E0F5618E176A_t.jpg",
  "cardboardMenu": "this.Menu_7B1A2C33_69BD_2D0F_41D4_D329BF96A750",
@@ -5704,7 +5704,7 @@
   }
  ],
  "hfov": 360,
- "label": "16. B  360 BA\u00d1O AUX - CASA    M+U",
+ "label": "16. B  360 BA\u00d1O AUX - CASA    BALMORAL",
  "id": "panorama_667603B1_6977_3B0B_41CE_D3636D4F4FA8",
  "thumbnailUrl": "media/panorama_667603B1_6977_3B0B_41CE_D3636D4F4FA8_t.jpg",
  "cardboardMenu": "this.Menu_7B1A2C33_69BD_2D0F_41D4_D329BF96A750",
@@ -5997,7 +5997,7 @@
    "click": "this.mainPlayList.set('selectedIndex', 0)"
   },
   {
-   "label": "1 B. 360 PARQUEADERO - CASA    M+U",
+   "label": "1 B. 360 PARQUEADERO - CASA    BALMORAL",
    "class": "MenuItem",
    "click": "this.mainPlayList.set('selectedIndex', 1)"
   },
@@ -6057,27 +6057,27 @@
    "click": "this.mainPlayList.set('selectedIndex', 12)"
   },
   {
-   "label": "13. 360 JUEGOS NIÑOS    M+U",
+   "label": "13. 360 JUEGOS NIÑOS    BALMORAL",
    "class": "MenuItem",
    "click": "this.mainPlayList.set('selectedIndex', 13)"
   },
   {
-   "label": "14. 360 OFICINA    M+U",
+   "label": "14. 360 OFICINA    BALMORAL",
    "class": "MenuItem",
    "click": "this.mainPlayList.set('selectedIndex', 14)"
   },
   {
-   "label": "15. 360 BAÑO PPAL - CASA    M+U",
+   "label": "15. 360 BAÑO PPAL - CASA    BALMORAL",
    "class": "MenuItem",
    "click": "this.mainPlayList.set('selectedIndex', 15)"
   },
   {
-   "label": "16. 360 BAÑO AUX - CASA    M+U",
+   "label": "16. 360 BAÑO AUX - CASA    BALMORAL",
    "class": "MenuItem",
    "click": "this.mainPlayList.set('selectedIndex', 16)"
   },
   {
-   "label": "16. B  360 BAÑO AUX - CASA    M+U",
+   "label": "16. B  360 BAÑO AUX - CASA    BALMORAL",
    "class": "MenuItem",
    "click": "this.mainPlayList.set('selectedIndex', 17)"
   }
